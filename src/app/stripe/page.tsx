@@ -1,3 +1,4 @@
+import StripeEventBanner from "@/components/stripe/EventBanner";
 import StripeNavbar from "@/components/stripe/Navbar";
 import StripeHeroSection from "@/components/stripe/HeroSection";
 import StripeStatsSection from "@/components/stripe/StatsSection";
@@ -16,6 +17,7 @@ export const metadata = {
 export default function StripePage() {
   return (
     <div className="bg-white min-h-screen">
+      <StripeEventBanner />
       <StripeNavbar />
       <main>
         <StripeHeroSection />

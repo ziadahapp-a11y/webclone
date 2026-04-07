@@ -2,6 +2,7 @@ import VercelNavbar from "@/components/vercel/Navbar";
 import VercelHeroSection from "@/components/vercel/HeroSection";
 import VercelTabsSection from "@/components/vercel/TabsSection";
 import VercelFeaturesSection from "@/components/vercel/FeaturesSection";
+import VercelInfraSection from "@/components/vercel/InfraSection";
 import VercelDeploySection from "@/components/vercel/DeploySection";
 import VercelAIGatewaySection from "@/components/vercel/AIGatewaySection";
 import VercelCTASection from "@/components/vercel/CTASection";
@@ -21,6 +22,7 @@ export default function VercelPage() {
         <VercelHeroSection />
         <VercelTabsSection />
         <VercelFeaturesSection />
+        <VercelInfraSection />
         <VercelDeploySection />
         <VercelAIGatewaySection />
         <VercelCTASection />
